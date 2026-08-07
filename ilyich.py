@@ -56,7 +56,7 @@ MESSAGE_INTRO = 'MessageToBePrintedInDecoder'
 ### connection parameters ###
 
 SCHEME = 'http'
-HOST = '185.195.80.111' # last changed 2017
+HOST = 'onlinetvrecorder.com' # previously '185.195.80.111' (2017-2026)
 PATH = '/quelle_neu1.php'
 
 USERAGENT = 'Linux-OTR-Decoder/0.4.592' # should work without
